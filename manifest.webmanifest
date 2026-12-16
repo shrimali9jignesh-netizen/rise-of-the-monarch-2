@@ -1,0 +1,10 @@
+{
+  "name": "Rise of the Monarch",
+  "short_name": "Monarch",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ec",
+  "theme_color": "#f6f4ec",
+  "description": "Plan, improve, achieve \u2014 your personal growth space."
+}
